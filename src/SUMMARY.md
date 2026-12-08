@@ -5,6 +5,7 @@
 - [Package Installation](library/package-installation.md)
 - [Integration in the Project](library/integration-in-project.md)
 - [Tag Basics](library/tag-basics.md)
+  - [Known Macros](library/known-macros.md)
 - [Displaying](library/displaying.md)
   - [UIKit](library/displaying-player-uikit.md)
   - [SwiftUI](library/displaying-player-swiftui.md)
