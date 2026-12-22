@@ -37,7 +37,7 @@ let package = Package(
             name: "AdPlayerLite",
             url:
                 "https://github.com/Aniview/ad-player-lite-ios-spm/releases/download/v\(artifactVersion)/AdPlayerLite.zip",
-            checksum: "00fb92598b61599a8d3c9e8c598761f29973879b3454c68c397d014d454b00b8"
+            checksum: "bc73f61c5d4cfe146981cfe3239b6e67451d2b3042f3ab5c9433e8b0a933b0d7"
         )
     ]
 )
