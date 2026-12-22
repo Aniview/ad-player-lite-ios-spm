@@ -3,7 +3,7 @@
 
 import PackageDescription
 
-private let artifactVersion = "1.16.0"
+private let artifactVersion = "1.17.0"
 
 let package = Package(
     name: "ad-player-lite-sources",
@@ -37,7 +37,7 @@ let package = Package(
             name: "AdPlayerLite",
             url:
                 "https://github.com/Aniview/ad-player-lite-ios-spm/releases/download/v\(artifactVersion)/AdPlayerLite.zip",
-            checksum: "b13c92eec5be45278120e5b3d0212b5d53c716ecd0fe0a7199e288d2bce0c9ed"
+            checksum: "00fb92598b61599a8d3c9e8c598761f29973879b3454c68c397d014d454b00b8"
         )
     ]
 )
